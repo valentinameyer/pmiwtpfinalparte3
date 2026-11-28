@@ -1,0 +1,384 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+Double+Pica:ital@0;1&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap');
+
+
+
+
+body {
+    background-color: #f4ead5;
+    color: #000000;
+    font-family: 'Libre Caslon Text', serif;
+}
+
+
+article {
+    background-color: #ede0c4;
+    color: #000000;
+}
+
+
+p {
+    color: #000000;
+}
+
+
+h1,h2,h3,h4,h5,h6 {
+    font-family: 'IM Fell Double Pica', serif;
+}
+
+
+header nav a.button {
+    background-color: #6E2C2B;
+    color: #F4EAD5;
+}
+
+
+
+header nav a.button:hover {
+    background-color: #4D1E1D;
+}
+
+.color-encabezado{
+    background-color: #c7b08e;
+}
+
+.color-titulo {
+    background-color: #dbb589;
+    color: #000000;
+}
+
+article button,
+article a.button {
+    background-color: #2C3E2D;
+    color: #F4EAD5;
+}
+
+
+article button:hover,
+article a.button:hover {
+    background-color: #3E2C23;
+}
+
+
+.tarjeta-col {
+    display: flex;
+}
+
+
+.tarjeta-col article {
+    width: 100%;
+    height: 100%;
+}
+
+.tarjeta-col article.border {
+    border-color: #7e6e67;
+}
+
+
+.bajar-cards {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+
+nav button menu {
+    min-width: 210px;
+    padding: 8px;
+}
+
+
+nav button menu a {
+    display: block;
+    width: 100%;
+    text-align: left;
+}
+
+
+main {
+    padding-top: 32px;
+}
+
+
+nav {
+    padding-top: 16px;
+}
+
+
+.menu-desplegable summary {
+    display: block;
+    background-color: transparent;
+}
+
+
+.menu-desplegable summary:hover {
+    background-color: transparent;
+}
+
+
+.menu-cuerpo {
+    background-color: #f4ead5;
+    padding: 12px;
+    border: 1px solid #3E2C23;
+    border-radius: 12px;
+    margin-top: 8px;
+}
+
+
+.menu-cuerpo a {
+    display: block;
+    text-align: left;
+    width: 100%;
+    padding: 8px 6px;
+    color: #3E2C23;
+    text-decoration: none;
+}
+
+
+.menu-cuerpo a:hover {
+    background-color: transparent;
+    color: #6E2C2B;
+}
+
+
+.menu-desplegable summary {
+    display: block;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 50%;
+    background-color: transparent;
+    text-align: center;
+}
+
+
+.menu-desplegable summary:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+
+.menu-desplegable summary i {
+    display: block;
+    width: 24px;
+    height: 24px;
+    line-height: 24px;
+    margin: 0 auto;
+}
+
+
+.card-proceso {
+    width: 100%;
+    max-width: 460px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.card-proceso span {
+    color: #3E2C23;
+}
+
+
+.img-proceso-igual {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+
+.btn-proceso {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border: 1px solid #3E2C23;
+    text-decoration: none;
+    font-weight: 600;
+    width: auto;
+    height: auto;
+}
+
+
+.btn-proceso img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.btn-pinterest {
+    background-color: #E3D2B4;
+    color: #3E2C23;
+    border-radius: 24px 24px 24px 4px;
+}
+
+
+.btn-pinterest:hover {
+    background-color: #D5BFA0;
+    color: #3E2C23;
+}
+
+
+.btn-flujo {
+    background-color: #d8c3a5;
+    color: #3E2C23;
+    border-radius: 4px 24px 24px 24px;
+}
+
+
+.btn-flujo:hover {
+    background-color: #c7b08e;
+    color: #3E2C23;
+}
+
+.contenedor-aventura {
+    width: 100%;
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.contenedor-aventura iframe {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    margin: 0 auto;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    /* para recortar lo que se pasa de los bordes de la caja y oculta las barras de scroll*/
+}
+
+.accion-aventura {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+
+.accion-aventura p {
+    margin: 0;
+}
+
+
+.btn-abrir-juego {
+    background-color: #c7b08e;
+    color: #3E2C23;
+    border-radius: 24px;
+    padding: 10px 22px;
+    text-decoration: none;
+}
+
+
+.btn-abrir-juego:hover {
+    background-color: #c7b08e;
+    color: #3E2C23;
+}
+
+
+@media (min-width: 601px) {
+    .columna-centrada {
+        grid-column: 3 / span 8;
+    }
+}
+
+
+.img-aventura {
+    padding: 15px;
+    max-width: 700px;
+}
+
+.boton-volver-arriba {
+    display: inline-block;
+    color: #7a5c43;
+    text-decoration: underline;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+
+.boton-volver-arriba:hover {
+    color: #592c28;
+    text-decoration: none;
+}
+
+
+h2 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+.footer-personalizado {
+    background-color: #c7b08e; 
+    margin-top: 48px;
+}
+
+/* CELULAR (small) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 40px;
+        line-height: 1.15;
+    }
+
+    main {
+        padding-top: 20px;
+    }
+
+    .bajar-cards,
+    .card-proceso {
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .img-proceso-igual {
+        height: 200px;
+    }
+
+    .contenedor-aventura iframe {
+        height: 280px;
+        border-radius: 8px;
+    }
+
+    .accion-aventura {
+        margin-top: 24px;
+    }
+}
+
+
+/*COMPUTADORA (medium)*/
+
+@media (min-width: 601px) {
+    header h1 {
+        font-size: 40px;
+    }
+
+    .img-proceso-igual {
+        height: 300px;
+    }
+
+    .contenedor-aventura iframe {
+        height: 450px;
+        max-width: 800px;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .contenedor-aventura iframe {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        border-radius: 8px;
+    }
+}
